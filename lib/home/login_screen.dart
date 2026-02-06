@@ -6,17 +6,82 @@ class LoginScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return SafeArea(
       child: Scaffold(
+        backgroundColor: Colors.white,
         body: Padding(
-          padding: const EdgeInsets.symmetric(horizontal:20.0),
+          padding: const EdgeInsets.symmetric(horizontal: 20.0),
           child: Column(
+            spacing: 40,
             children: [
+              Spacer(flex: 1,),
               Image.asset("assets/image/facebook-svgrepo-com (1) 1.png"),
+              Spacer(flex: 1,),
               CustomTextFormField(
                 hintText: "Mobile Number or Email Address",
                 isPassword: false,
               ),
               CustomTextFormField(hintText: "Password", isPassword: true),
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () {},
+                  style: ElevatedButton.styleFrom(
+                    padding: EdgeInsets.symmetric(vertical: 16),
+                    backgroundColor: Colors.blue,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(16),
+                    ),
+                  ),
 
+                  child: Text(
+                    "Login",
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontWeight: FontWeight.normal,
+                      fontSize: 16,
+                    ),
+                  ),
+                ),
+              ),
+              TextButton(
+                onPressed: () {},
+                child: Text(
+                  "Forgot Password ?",
+                  style: TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                    color: Colors.grey,
+                  ),
+                ),
+              ),
+              Spacer(flex: 1,),
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () {},
+                  style: ElevatedButton.styleFrom(
+                    elevation: 0,
+                    padding: EdgeInsets.symmetric(vertical: 16),
+                    backgroundColor: Colors.white,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(16),
+                      side: BorderSide(
+                        width: 2,
+                        color: Colors.blue,
+                      ),
+                    ),
+                  ),
+
+                  child: Text(
+                    "Create Account",
+                    style: TextStyle(
+                      color: Colors.blue,
+                      fontWeight: FontWeight.normal,
+                      fontSize: 16,
+                    ),
+                  ),
+                ),
+              ),
+              Image.asset("assets/image/Meta Logo.png")
               // TextFormField(
               //   cursorColor: Colors.blue,
               //   decoration: InputDecoration(
