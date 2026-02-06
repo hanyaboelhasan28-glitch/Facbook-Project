@@ -2,21 +2,25 @@ import 'package:flutter/material.dart';
 
 class CustomTextFormField extends StatelessWidget {
   String hintText;
-
-   CustomTextFormField({super.key, required this.hintText});
+  bool isPassword;
+  CustomTextFormField({
+    super.key,
+    required this.hintText,
+    required this.isPassword,
+  });
 
   @override
   Widget build(BuildContext context) {
     return TextFormField(
       cursorColor: Colors.blue,
       decoration: InputDecoration(
-        suffixIcon: IconButton(
-          onPressed: () {},
-          icon: Icon(Icons.visibility_off),
-        ),
+        suffixIcon: isPassword
+            ? IconButton(onPressed: () {}, icon: Icon(Icons.visibility_off))
+            : null,
+
         filled: true,
         fillColor: Color(0x78d6dff1),
-        hintText: "Password",
+        hintText: hintText,
         hintStyle: TextStyle(
           fontSize: 16,
           color: Colors.grey,
@@ -34,6 +38,7 @@ class CustomTextFormField extends StatelessWidget {
           borderRadius: BorderRadius.circular(16),
           borderSide: BorderSide(width: 2, color: Colors.red),
         ),
-      ), );
+      ),
+    );
   }
 }
