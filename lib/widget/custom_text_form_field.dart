@@ -12,6 +12,12 @@ class CustomTextFormField extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      validator: (value){
+        if(value==null || value.isEmpty){
+          return "please enter some text";
+        }
+        return null;
+      },
       cursorColor: Colors.blue,
       decoration: InputDecoration(
         suffixIcon: isPassword
