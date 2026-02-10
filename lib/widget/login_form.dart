@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+import '../home/home_screen.dart';
 import 'custom_text_form_field.dart';
 
 class LoginForm extends StatefulWidget {
@@ -30,6 +30,7 @@ class _LoginFormState extends State<LoginForm> {
             child: ElevatedButton(
               onPressed: () {
                 if (_formkey.currentState!.validate()) {
+                  Navigator.pushReplacementNamed(context, HomeScreen.routeName);
                 }
               },
               style: ElevatedButton.styleFrom(

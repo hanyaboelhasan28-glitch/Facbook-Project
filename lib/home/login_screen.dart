@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:untitled2/widget/custom_text_form_field.dart';
 import 'package:untitled2/widget/login_form.dart';
 
 class LoginScreen extends StatefulWidget {
+  static const String routeName="/login";
   @override
   State<LoginScreen> createState() => _LoginScreenState();
 }
